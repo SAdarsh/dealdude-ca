@@ -596,3 +596,8 @@ table.offers tr + tr td { border-top: 1px dotted var(--outline); }
 
 /* Feature tiles: monochrome glyph boxes with a hairline, like device icons. */
 .tile .icon { background: transparent; border: 1px solid var(--outline); border-radius: 12px; }
+
+/* Amazon.ca picks: our notes per product, button pinned to the bottom of the card. */
+.pick ul { margin: 0; padding-left: 1.2em; color: var(--ink-2); }
+.pick .pick-label { margin-top: 6px; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); }
+.pick .btn { margin-top: auto; align-self: flex-start; }
